@@ -17,7 +17,7 @@ Legenda Malaysia ialah permainan ulang kaji Sejarah Android percuma untuk pelaja
 3. Gunakan mata yang diperoleh untuk memilih peningkatan wira dalam pertempuran rekaan, atau teruskan latihan bertulis tanpa bertempur.
 4. Kembali kemudian dan cuba semula soalan yang sukar. Kemajuan disimpan pada peranti yang sama.
 
-Terdapat 46 bab dan 675 item latihan dalam versi 1.3. Bahasa Melayu ialah bahasa lalai. Pilih **English** untuk menukar bahasa. Tiada akaun, iklan, pembelian dalam aplikasi atau yuran langganan.
+Terdapat 46 bab dan 675 item latihan dalam versi 1.6.1. Bahasa Melayu ialah bahasa lalai. Pilih **English** untuk menukar bahasa. Tiada akaun, iklan, pembelian dalam aplikasi atau yuran langganan.
 
 Kami berharap latihan berkala dapat meningkatkan kefahaman, keyakinan dan pencapaian pelajar. Markah permainan ialah panduan ulang kaji sahaja. Tiada jaminan lulus atau peningkatan gred. Bahan ini disusun mengikut topik Sejarah KSSM secara bebas tanpa pengesahan rasmi Kementerian Pendidikan Malaysia (KPM) atau Lembaga Peperiksaan. Rujuk buku teks semasa dan guru. Unsur pertempuran dan kuasa wira ialah rekaan.
 
@@ -38,7 +38,7 @@ Ursa Warrior Technology Sdn Bhd created this free Android game as a corporate so
 3. Spend earned points on a hero upgrade for a fictional battle, or skip combat and practise a written answer.
 4. Return to the difficult questions later. Progress stays on the same device.
 
-Version 1.3 covers 46 chapters with 675 practice items. Bahasa Melayu is the default. Tap **English** to switch. There are no accounts, advertising, in-app purchases or subscription fees.
+Version 1.6.1 covers 46 chapters with 675 practice items. Bahasa Melayu is the default. Tap **English** to switch. There are no accounts, advertising, in-app purchases or subscription fees.
 
 We hope regular practice helps students understand history, build confidence and improve their results. Practice scores cannot predict an exam grade. No pass or improvement is guaranteed. The material follows KSSM Sejarah topics independently. It has no official endorsement from Malaysia’s Ministry of Education or examination authorities. Check your current textbook and ask your teacher. Battles and hero abilities are fictional.
 

@@ -4,7 +4,7 @@ Ursa Warrior Technology Sdn Bhd · SSM 202501036958 / 1638368P · [matthew@ursaw
 
 Tarikh pemerbadanan · 7 Ogos 2025 / Incorporated on 7 August 2025
 
-Android 1.3 · 25 Disember 2026 / 25 December 2026
+Android 1.6.1 · 25 Disember 2026 / 25 December 2026
 
 ## Bahasa Melayu
 
